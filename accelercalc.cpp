@@ -1,6 +1,21 @@
 #include <cmath>
 #include <iostream>
 
+void afromvt(double& a, double& v, double& u, double& t)
+{
+	a = (v-u)/t;
+}
+
+void afromst(double& a, double& s, double& u, double& t)
+{
+	a = (2*(s-(ut)))/(t*t)
+}
+
+void afromvs(double& a, double& v, double& u, double& s)
+{
+	a = ((v*v) - (u*u))/(2 * s);
+}
+
 int main()
 {
 	std::cout << "THIS IS A PROGRAM TO CALCULATE THE ACCELERATION OF A PARTICLE BASED ON ITS MOTIOIN PARAMETERS" << '\n';
