@@ -8,7 +8,7 @@ void afromvt(double& a, double& v, double& u, double& t)
 
 void afromst(double& a, double& s, double& u, double& t)
 {
-	a = (2*(s-(ut)))/(t*t)
+	a = (2*(s-(u*t)))/(t*t)
 }
 
 void afromvs(double& a, double& v, double& u, double& s)
