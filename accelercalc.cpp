@@ -58,5 +58,8 @@ int main()
 	double v{};
 	std::cin >> v;
 
+	calcfunc(a, v, u, s, t);
+	std::cout << "Acceleration is: " << a << '\n';
+
 	return 0;
 }
